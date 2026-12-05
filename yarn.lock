@@ -285,10 +285,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node-cron@npm:^3.0.7":
-  version: 3.0.7
-  resolution: "@types/node-cron@npm:3.0.7"
-  checksum: 1a37bd32efe55a285b08299ef4fb8b11edaa1c0d4ef5d541611a9a4a631b4d5db3dbb5b02321ce04b882d4d07f4b3a05c2ff5fd70ce4614d7f8abd45d2f28da2
+"@types/node-cron@npm:^4.6.0":
+  version: 4.6.0
+  resolution: "@types/node-cron@npm:4.6.0"
+  dependencies:
+    node-cron: "*"
+  checksum: 731f474304ce87bce27afd3fdc24898ca1ff9c702f4fae708796e70ebbc03a91119fa7eca98ad1460eda9724f6250b15d9c56ce8d30b83d73754fccb535fe44b
   languageName: node
   linkType: hard
 
@@ -2624,12 +2626,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-cron@npm:^3.0.2":
-  version: 3.0.2
-  resolution: "node-cron@npm:3.0.2"
-  dependencies:
-    uuid: 8.3.2
-  checksum: dd21585c0d4069a0752022dad9b8380a4393c4783ec78355ffa99ff32b018c3743a35d4ebf9d7c7863949e94e302b440f58c884eb4960e71c7260d817e2d3f25
+"node-cron@npm:*, node-cron@npm:^4.6.0":
+  version: 4.6.0
+  resolution: "node-cron@npm:4.6.0"
+  checksum: a4610711e784242e9c4fcf44391ced7a87b389df09dce28b08b1581cc7ab25b784ff4f5241d1bb6e001736b349338eb0317078d73d96379c297e40fea4ab7b64
   languageName: node
   linkType: hard
 
@@ -3093,7 +3093,7 @@ __metadata:
     "@sentry/node": ^7.42.0
     "@types/lodash": ^4.14.191
     "@types/node": ^18.15.0
-    "@types/node-cron": ^3.0.7
+    "@types/node-cron": ^4.6.0
     "@typescript-eslint/eslint-plugin": ^5.54.1
     axios: ^0.21.1
     discord.js: ^13.13.1
@@ -3106,7 +3106,7 @@ __metadata:
     eslint-plugin-unicorn: ^46.0.0
     inversify: ^6.0.1
     lodash: ^4.17.21
-    node-cron: ^3.0.2
+    node-cron: ^4.6.0
     reflect-metadata: ^0.1.13
     typescript: ^4.7.4
   languageName: unknown
@@ -3654,15 +3654,6 @@ __metadata:
   version: 1.0.2
   resolution: "util-deprecate@npm:1.0.2"
   checksum: 474acf1146cb2701fe3b074892217553dfcf9a031280919ba1b8d651a068c9b15d863b7303cb15bd00a862b498e6cf4ad7b4a08fb134edd5a6f7641681cb54a2
-  languageName: node
-  linkType: hard
-
-"uuid@npm:8.3.2":
-  version: 8.3.2
-  resolution: "uuid@npm:8.3.2"
-  bin:
-    uuid: dist/bin/uuid
-  checksum: 5575a8a75c13120e2f10e6ddc801b2c7ed7d8f3c8ac22c7ed0c7b2ba6383ec0abda88c905085d630e251719e0777045ae3236f04c812184b7c765f63a70e58df
   languageName: node
   linkType: hard
 

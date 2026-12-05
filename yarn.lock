@@ -138,6 +138,63 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@inversifyjs/common@npm:2.0.3":
+  version: 2.0.3
+  resolution: "@inversifyjs/common@npm:2.0.3"
+  checksum: de69c208a3bf02ed4409850ac1cdf5dad95bc519fdb6feda12f20028f3e2c8bc2d4e75724048770bb327882828f2c518c6d12b65965c5c74f3bb5783e2885d43
+  languageName: node
+  linkType: hard
+
+"@inversifyjs/container@npm:3.2.1":
+  version: 3.2.1
+  resolution: "@inversifyjs/container@npm:3.2.1"
+  dependencies:
+    "@inversifyjs/common": 2.0.3
+    "@inversifyjs/core": 15.1.1
+    "@inversifyjs/plugin": 0.3.3
+    "@inversifyjs/reflect-metadata-utils": 1.5.2
+  peerDependencies:
+    reflect-metadata: ~0.2.2
+  checksum: d1dbef1b1f175460670e8bb9ab7dba00abbfbd2f06d29632c9d852fd76af96f86d33d4f7e3f53c5f231e7723670c02c2e6233b44756c2aa800bdfb38e5a8ae5a
+  languageName: node
+  linkType: hard
+
+"@inversifyjs/core@npm:15.1.1":
+  version: 15.1.1
+  resolution: "@inversifyjs/core@npm:15.1.1"
+  dependencies:
+    "@inversifyjs/common": 2.0.3
+    "@inversifyjs/prototype-utils": 0.2.3
+    "@inversifyjs/reflect-metadata-utils": 1.5.2
+  checksum: 3047d29652404516b19bbeadc989dbc020857685e937c0c6ddd3bd3e15236b18c4ca40f0bf409c11a42463694a7ae3c7e2d113386c74b85a793093bd533318c0
+  languageName: node
+  linkType: hard
+
+"@inversifyjs/plugin@npm:0.3.3":
+  version: 0.3.3
+  resolution: "@inversifyjs/plugin@npm:0.3.3"
+  checksum: d785d9ac068a14de367957a7364e681d07d71aec04bb4c2919bf9c042367a356c75fabc6e4ed1bca1acce6572d337e88e4c4c0d590efec47a1650c32a13b881d
+  languageName: node
+  linkType: hard
+
+"@inversifyjs/prototype-utils@npm:0.2.3":
+  version: 0.2.3
+  resolution: "@inversifyjs/prototype-utils@npm:0.2.3"
+  dependencies:
+    "@inversifyjs/common": 2.0.3
+  checksum: 8b6686948d5f5b1b2ef30c05927be12bea36e198695198088a39c2753c58426a6877bdc6d50bbc88aeeb7d0a6d6e413454ec9e710730cabeda60c2f82cb563a0
+  languageName: node
+  linkType: hard
+
+"@inversifyjs/reflect-metadata-utils@npm:1.5.2":
+  version: 1.5.2
+  resolution: "@inversifyjs/reflect-metadata-utils@npm:1.5.2"
+  peerDependencies:
+    reflect-metadata: ~0.2.2
+  checksum: 5773b905fb829834ce185a586d1ad45ca0bbb9f63606c0ade9c37bdc6b06eb512cd171f56137f0a548e2c6236fc13cbb3e1cc45aa78048d543744a30a7dfff5f
+  languageName: node
+  linkType: hard
+
 "@nodelib/fs.scandir@npm:2.1.5":
   version: 2.1.5
   resolution: "@nodelib/fs.scandir@npm:2.1.5"
@@ -2017,10 +2074,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"inversify@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "inversify@npm:6.0.1"
-  checksum: b6c9b56ef7817a71534b06101c2b0a0130b67c47a769f58794d9c0643591a83ac02be30a48c00cb729c0c83ece96dde369c419d48c32d0201c6cc7407629fbc5
+"inversify@npm:^8.3.1":
+  version: 8.3.1
+  resolution: "inversify@npm:8.3.1"
+  dependencies:
+    "@inversifyjs/common": 2.0.3
+    "@inversifyjs/container": 3.2.1
+    "@inversifyjs/core": 15.1.1
+  checksum: f61a75d47712f9216f8a4f3957270662d5c81b0e89a82d5a833df51ff0306fed632def9ef37895b6d46cf820452936fc0e1ab34c635cde06d6fe6113eeaaf88d
   languageName: node
   linkType: hard
 
@@ -3104,7 +3165,7 @@ __metadata:
     eslint-plugin-n: ^15.6.1
     eslint-plugin-promise: ^6.1.1
     eslint-plugin-unicorn: ^46.0.0
-    inversify: ^6.0.1
+    inversify: ^8.3.1
     lodash: ^4.17.21
     node-cron: ^3.0.2
     reflect-metadata: ^0.1.13
